@@ -58,7 +58,11 @@ function App() {
 
       <ul className="tracks-list">
         {tracks.map((track, index) => (
-          <TrackItem key={track.id || `${track.name}-${index}`} index={index} track={track} />
+          <TrackItem
+            key={track.id || `${track.name}-${index}`}
+            index={index}
+            track={track}
+          />
         ))}
       </ul>
     </div>
@@ -66,5 +70,3 @@ function App() {
 }
 
 export default App;
-
-
